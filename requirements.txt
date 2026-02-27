@@ -1,0 +1,7 @@
+requests
+schedule
+pytz
+yfinance
+pandas
+selenium
+webdriver-manager
